@@ -17,8 +17,13 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 #silkwood-loader .silkwood-loader__canvas{display:block;width:88px;height:88px}
 @keyframes silkwood-loader-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#silkwood-loader .silkwood-loader__ring::after{animation:none;border-top-color:rgba(153,78,20,.7);border-right-color:transparent}}
+/* Let the YouTube hero load/play under the loader + logo intro (child may be visibility:visible) */
+body.silkwood-loading #home-hero-video{visibility:visible!important;opacity:0;pointer-events:none}
 </style>
 <link rel="preload" as="image" href="/assets/brand/logo-on-light.png" fetchpriority="high" />
+<link rel="preconnect" href="https://www.youtube.com" />
+<link rel="preconnect" href="https://www.youtube-nocookie.com" />
+<link rel="preconnect" href="https://i.ytimg.com" />
 
 <link rel="stylesheet" href="/css/silkwood.css?v=b80577d136" />
 <meta charset="utf-8"/>
@@ -81,24 +86,20 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 </video>
 </div>
 <div class="absolute inset-0 z-0 overflow-hidden bg-ink">
-<div id="home-hero-video" class="absolute inset-0 w-full h-full" data-yt-hero-mount data-yt-id="trBRtzuYnDg"></div>
+<div id="home-hero-video" class="absolute inset-0 w-full h-full" data-yt-hero-mount data-yt-id="trBRtzuYnDg" data-yt-mounted="1">
+<div class="silkwood-yt-hero" aria-hidden="true">
+<iframe class="silkwood-yt-hero__frame" title="Silkwood Hotel video" src="https://www.youtube.com/embed/trBRtzuYnDg?autoplay=1&amp;mute=1&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&amp;loop=1&amp;playlist=trBRtzuYnDg&amp;enablejsapi=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1"></iframe>
+</div>
+</div>
 <div class="absolute inset-0 bg-black/40 pointer-events-none"></div>
 </div>
 <div class="home-hero-inner relative z-10 text-center px-4 md:px-6 max-w-4xl mx-auto flex flex-col items-center">
-<h1 class="hero-enter__title font-display-lg text-4xl md:text-7xl text-white mb-6 leading-tight">
+<h1 class="hero-enter__title font-display-lg text-3xl md:text-5xl text-white mb-5 leading-tight">
             A Stay Worth Remembering
         </h1>
-<p class="hero-enter__text font-body-lg text-white/90 text-base md:text-xl mb-8 md:mb-10 max-w-2xl mx-auto">
+<p class="hero-enter__text font-body-lg text-white/90 text-base md:text-lg max-w-2xl mx-auto">
             91 rooms in Ikeja GRA, about 10 to 15 minutes from the airport, with pool, dining, gym, and Strands Spa.
         </p>
-<div class="hero-enter__cta flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
-<a href="/rooms" class="home-hero-cta btn-interact bg-warm-copper text-white px-8 py-3 md:px-10 md:py-4 font-label-caps uppercase tracking-widest">
-                Book Your Stay
-            </a>
-<a href="/rooms" class="home-hero-cta border border-white text-white px-8 py-3 md:px-10 md:py-4 font-label-caps uppercase tracking-widest hover:bg-white hover:text-warm-copper transition-colors duration-300">
-                Explore The Hotel
-            </a>
-</div>
 </div>
 </section>
 <!-- Booking Bar (StayEazi) -->
@@ -285,8 +286,8 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 </section>
 </main>
 <div id="site-footer-root"></div>
-<script src="/js/hotel-images.js?v=67e3e39ca4"></script>
-<script src="/js/site-chrome.js?v=a2de14ed9a"></script>
+<script src="/js/hotel-images.js?v=f2b59de7a2"></script>
+<script src="/js/site-chrome.js?v=de0eb6c4e5"></script>
 <script>
 (function () {
   var images = window.SilkwoodImages;

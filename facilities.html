@@ -25,7 +25,7 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Facilities | Silkwood Hotel</title>
 <link rel="canonical" href="https://silkwoodhotels.com/facilities" />
-<meta name="description" content="Explore Silkwood Hotel facilities in Ikeja GRA — restaurant, pool, Strands Bar, gym, and reception." />
+<meta name="description" content="Explore Silkwood Hotel facilities in Ikeja GRA — restaurant, pool, Strands Spa, Strands Bar, gym, and reception." />
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;700&amp;family=Montserrat:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -66,7 +66,7 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 <span class="hero-enter__text font-label-caps text-on-primary uppercase mb-4 block">Facilities</span>
 <h1 class="hero-enter__title font-display-lg text-display-lg text-on-primary mb-6">On property</h1>
 <p class="hero-enter__text font-body-lg text-on-primary/90 max-w-lg">
-Restaurant, pool, Strands Bar, gym, and reception — everything you need during a stay in Ikeja GRA.
+Restaurant, pool, Strands Spa, Strands Bar, gym, and reception — everything you need during a stay in Ikeja GRA.
 </p>
 </div>
 </div>
@@ -78,7 +78,7 @@ Restaurant, pool, Strands Bar, gym, and reception — everything you need during
 <span class="font-label-caps text-on-tertiary-container uppercase mb-4 block">Silkwood Hotel</span>
 <h2 class="font-headline-lg text-headline-lg text-ink mb-8">A four-star stay in Ikeja GRA.</h2>
 <p class="font-body-lg text-on-surface-variant mb-10 leading-relaxed">
-91 rooms and the spaces guests use between them: restaurant, outdoor pool, Strands Bar by the pool, gym, and a welcoming reception lobby.
+91 rooms and the spaces guests use between them: restaurant, outdoor pool, Strands Spa, Strands Bar by the pool, gym, and a welcoming reception lobby.
 </p>
 <div class="flex items-center gap-4">
 <div class="w-12 h-[0.5px] bg-outline-variant"></div>
@@ -133,6 +133,37 @@ An outdoor pool for a quiet swim in Ikeja GRA. Strands Bar sits poolside for gue
 </div>
 </div>
 <div class="md:w-1/2" id="pool-slider"></div>
+</div>
+</div>
+</section>
+
+<!-- Strands Spa -->
+<section class="py-section-gap bg-surface-container-low px-margin-mobile lg:px-margin-desktop overflow-hidden">
+<div class="max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row gap-gutter items-center reveal-on-scroll">
+<div class="md:w-1/2 order-2 md:order-1" id="spa-slider"></div>
+<div class="md:w-1/2 md:pl-16 order-1 md:order-2 mb-12 md:mb-0">
+<span class="material-symbols-outlined text-primary mb-4 icon-mask-reveal" style="font-size: 32px;">spa</span>
+<span class="font-label-caps text-golden-ochre mb-3 block tracking-widest">WELLNESS</span>
+<h2 class="font-headline-lg text-headline-lg text-ink mb-6">Strands Spa</h2>
+<p class="font-body-lg text-on-surface-variant mb-8 leading-relaxed">
+A quiet spa on property for guests who want to unwind during a stay in Ikeja GRA. Ask reception for treatments and hours.
+</p>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 font-body-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+On-property spa
+</li>
+<li class="flex items-center gap-3 font-body-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+Open to hotel guests
+</li>
+<li class="flex items-center gap-3 font-body-md text-on-surface">
+<span class="material-symbols-outlined text-secondary text-sm">check_circle</span>
+Ask reception for hours
+</li>
+</ul>
+</div>
 </div>
 </div>
 </section>
@@ -231,8 +262,8 @@ Check-in from 14:00; check-out by 12:00. The front desk can help with dining, fa
 </section>
 </main>
 <div id="site-footer-root"></div>
-<script src="/js/hotel-images.js?v=67e3e39ca4"></script>
-<script src="/js/site-chrome.js?v=a2de14ed9a"></script>
+<script src="/js/hotel-images.js?v=f2b59de7a2"></script>
+<script src="/js/site-chrome.js?v=de0eb6c4e5"></script>
 <script>
 (function () {
   var images = window.SilkwoodImages;
@@ -259,6 +290,7 @@ Check-in from 14:00; check-out by 12:00. The front desk can help with dining, fa
 
   fill("restaurant-slider", fac.restaurant, "Restaurant at Silkwood Hotel");
   fill("pool-slider", fac.pool || fac.poolBar, "Pool at Silkwood Hotel");
+  fill("spa-slider", fac.spa, "Strands Spa at Silkwood Hotel");
   fill("bar-slider", fac.strandsBar || fac.poolBar, "Strands Bar at Silkwood Hotel");
   fill("gym-slider", fac.gym, "Gym at Silkwood Hotel");
   fill("reception-slider", (fac.reception || []).slice(0, 6), "Reception at Silkwood Hotel");

@@ -247,6 +247,21 @@
     "Gym at Silkwood Hotel"
   );
 
+  const spa = imgs(
+    "spa",
+    [
+      "silkwoodspa.jpg",
+      "silkwoodspa-3.jpg",
+      "silkwoodspa-4.jpg",
+      "silkwoodspa-7.jpg",
+      "silkwoodspa-9.jpg",
+      "silkwoodspa-10.jpg",
+      "silkwoodspa-11.jpg",
+      "silkwoodspa-15.jpg"
+    ],
+    "Strands Spa at Silkwood Hotel"
+  );
+
   const outdoor = imgs(
     "outdoor",
     [
@@ -359,6 +374,8 @@
     facilitiesPageHero: [
       poolBar[0],
       poolBar[2] || poolBar[1],
+      spa[0],
+      spa[2] || spa[1],
       gym[0],
       gym[1] || gym[0],
       outdoor[0],
@@ -372,6 +389,7 @@
       poolBar: poolBar,
       pool: pool,
       strandsBar: strandsBar,
+      spa: spa,
       gym: gym,
       reception: reception,
       restaurant: imgs(
@@ -536,6 +554,7 @@
           )
         );
         push("facilities", poolBar);
+        push("facilities", spa);
         push("facilities", gym);
         push("facilities", reception);
         push("conference", mainHall);

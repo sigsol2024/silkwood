@@ -17,8 +17,12 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 #silkwood-loader .silkwood-loader__canvas{display:block;width:88px;height:88px}
 @keyframes silkwood-loader-spin{to{transform:rotate(360deg)}}
 @media (prefers-reduced-motion:reduce){#silkwood-loader .silkwood-loader__ring::after{animation:none;border-top-color:rgba(153,78,20,.7);border-right-color:transparent}}
+body.silkwood-loading #about-hero-video{visibility:visible!important;opacity:0;pointer-events:none}
 </style>
 <link rel="preload" as="image" href="/assets/brand/logo-on-light.png" fetchpriority="high" />
+<link rel="preconnect" href="https://www.youtube.com" />
+<link rel="preconnect" href="https://www.youtube-nocookie.com" />
+<link rel="preconnect" href="https://i.ytimg.com" />
 
 <link rel="stylesheet" href="/css/silkwood.css?v=b80577d136" />
 <meta charset="utf-8"/>
@@ -83,7 +87,11 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 <!-- Hero Section -->
 <section class="page-hero page-hero--center hero-enter relative w-full overflow-hidden" data-hero>
 <div class="absolute inset-0 z-0 overflow-hidden bg-ink">
-<div id="about-hero-video" class="absolute inset-0 w-full h-full" data-yt-hero-mount data-yt-id="trBRtzuYnDg"></div>
+<div id="about-hero-video" class="absolute inset-0 w-full h-full" data-yt-hero-mount data-yt-id="trBRtzuYnDg" data-yt-mounted="1">
+<div class="silkwood-yt-hero" aria-hidden="true">
+<iframe class="silkwood-yt-hero__frame" title="Silkwood Hotel video" src="https://www.youtube.com/embed/trBRtzuYnDg?autoplay=1&amp;mute=1&amp;controls=0&amp;rel=0&amp;modestbranding=1&amp;playsinline=1&amp;loop=1&amp;playlist=trBRtzuYnDg&amp;enablejsapi=1" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1"></iframe>
+</div>
+</div>
 <div class="absolute inset-0 bg-gradient-to-t from-ink/70 via-ink/30 to-transparent pointer-events-none"></div>
 </div>
 <div class="page-hero-inner relative z-10 text-center px-6 max-w-4xl mx-auto flex flex-col items-center">
@@ -182,8 +190,8 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 </section>
 </main>
 <div id="site-footer-root"></div>
-<script src="/js/hotel-images.js?v=67e3e39ca4"></script>
-<script src="/js/site-chrome.js?v=a2de14ed9a"></script>
+<script src="/js/hotel-images.js?v=f2b59de7a2"></script>
+<script src="/js/site-chrome.js?v=de0eb6c4e5"></script>
 <script>
 (function () {
   var images = window.SilkwoodImages;

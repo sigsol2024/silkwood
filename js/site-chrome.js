@@ -216,6 +216,32 @@
     });
   }
 
+  function nudgeYoutubeHeroPlay() {
+    document.querySelectorAll("[data-yt-hero-mount] iframe.silkwood-yt-hero__frame").forEach(
+      function (frame) {
+        try {
+          if (!frame.contentWindow) return;
+          frame.contentWindow.postMessage(
+            JSON.stringify({ event: "command", func: "mute", args: [] }),
+            "*"
+          );
+          frame.contentWindow.postMessage(
+            JSON.stringify({ event: "command", func: "playVideo", args: [] }),
+            "*"
+          );
+        } catch (e) {
+          /* ignore cross-origin / not-ready */
+        }
+      }
+    );
+  }
+
+  /** Start YouTube under the logo intro ASAP so it is already playing when the intro lifts */
+  function prefetchYoutubeHeroEarly() {
+    ensureYoutubeHeroMount();
+    nudgeYoutubeHeroPlay();
+  }
+
   function startHeroEntrance() {
     ensureYoutubeHeroMount();
     if (heroStarted) return;
@@ -268,6 +294,8 @@
   }
 
   function initLogoIntroPrefetch() {
+    // Warm the YouTube hero while the page loader / logo intro runs
+    prefetchYoutubeHeroEarly();
     if (!isLogoIntroEligible()) return;
     const video = document.querySelector("#silkwood-logo-intro video");
     if (!video) return;
@@ -378,10 +406,16 @@
     }
 
     startHeroEntrance();
+    nudgeYoutubeHeroPlay();
     logLoader("logo-intro-near-end");
   }
 
   function startLogoIntro(loaderReason) {
+    // Keep YouTube loading/playing under the logo cover from the first moment
+    prefetchYoutubeHeroEarly();
+    // Nudge again shortly after — iframe may not accept commands until player is ready
+    window.setTimeout(nudgeYoutubeHeroPlay, 400);
+    window.setTimeout(nudgeYoutubeHeroPlay, 1200);
     const overlay = document.getElementById("silkwood-logo-intro");
     const video = overlay && overlay.querySelector("video");
     if (!overlay || !video) {
