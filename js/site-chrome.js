@@ -9,6 +9,7 @@
     encodeURIComponent(ADDRESS) +
     "&z=16&output=embed";
   const WHATSAPP_URL = "https://wa.me/2347072032040";
+  const YOUTUBE_HERO_ID = "trBRtzuYnDg";
   const BOOK_HREF = "/rooms";
   const SOCIAL = {
     instagram: "https://www.instagram.com/silkwoodhotelikeja",
@@ -189,7 +190,34 @@
     return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   }
 
+  function buildYoutubeHeroHtml(videoId) {
+    const id = videoId || YOUTUBE_HERO_ID;
+    const src =
+      "https://www.youtube.com/embed/" +
+      encodeURIComponent(id) +
+      "?autoplay=1&mute=1&controls=0&rel=0&modestbranding=1&playsinline=1&loop=1&playlist=" +
+      encodeURIComponent(id) +
+      "&enablejsapi=1";
+    return (
+      '<div class="silkwood-yt-hero" aria-hidden="true">' +
+      '<iframe class="silkwood-yt-hero__frame" title="Silkwood Hotel video" src="' +
+      src +
+      '" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="eager" referrerpolicy="strict-origin-when-cross-origin" tabindex="-1"></iframe>' +
+      "</div>"
+    );
+  }
+
+  function ensureYoutubeHeroMount() {
+    document.querySelectorAll("[data-yt-hero-mount]").forEach(function (el) {
+      if (el.getAttribute("data-yt-mounted") === "1") return;
+      el.setAttribute("data-yt-mounted", "1");
+      const id = el.getAttribute("data-yt-id") || YOUTUBE_HERO_ID;
+      el.innerHTML = buildYoutubeHeroHtml(id);
+    });
+  }
+
   function startHeroEntrance() {
+    ensureYoutubeHeroMount();
     if (heroStarted) return;
     heroStarted = true;
     document.body.classList.add("silkwood-hero-ready");

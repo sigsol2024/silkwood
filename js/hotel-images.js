@@ -46,7 +46,7 @@
       about: [
         "There are 42 Classic Rooms in the house — a considered base for business or leisure in Ikeja GRA.",
         "Each room has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
-        "24-hour room service is available. Check-in is from 14:00; check-out is by 11:00. Enquire for rates and availability."
+        "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],
       amenities: {
         inRoom: ["Air-conditioning", "Work desk", "In-room safe", "Satellite TV"],
@@ -80,7 +80,7 @@
       about: [
         "There are 30 Deluxe Rooms — more space for guests who want room to settle in during a Lagos stay.",
         "Each room has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
-        "24-hour room service is available. Check-in is from 14:00; check-out is by 11:00. Enquire for rates and availability."
+        "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],
       amenities: {
         inRoom: ["Air-conditioning", "Work desk", "In-room safe", "Satellite TV"],
@@ -114,7 +114,7 @@
       about: [
         "There are 24 Premium Rooms — quieter stays with more room to work and rest.",
         "Each room has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
-        "24-hour room service is available. Check-in is from 14:00; check-out is by 11:00. Enquire for rates and availability."
+        "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],
       amenities: {
         inRoom: ["Air-conditioning", "Work desk", "In-room safe", "Satellite TV"],
@@ -148,7 +148,7 @@
       about: [
         "There are six Executive Rooms in the house — a quieter, more spacious stay for guests travelling for work or a longer visit to Ikeja GRA.",
         "Each room has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
-        "24-hour room service is available. Check-in is from 14:00; check-out is by 11:00. Enquire for rates and availability."
+        "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],
       amenities: {
         inRoom: ["Air-conditioning", "Work desk", "In-room safe", "Satellite TV"],
@@ -182,7 +182,7 @@
       about: [
         "There are four Diplomatic Suites — the most private stays in the house for guests who need space and quiet.",
         "Each suite has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
-        "24-hour room service is available. Check-in is from 14:00; check-out is by 11:00. Enquire for rates and availability."
+        "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],
       amenities: {
         inRoom: ["Air-conditioning", "Work desk", "In-room safe", "Satellite TV"],

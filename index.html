@@ -20,7 +20,7 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 </style>
 <link rel="preload" as="image" href="/assets/brand/logo-on-light.png" fetchpriority="high" />
 
-<link rel="stylesheet" href="/css/silkwood.css?v=e57e3eb2ef" />
+<link rel="stylesheet" href="/css/silkwood.css?v=b80577d136" />
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Silkwood Hotel | Ikeja GRA, Lagos</title>
@@ -80,8 +80,8 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 <source src="/assets/Silkwood_Hotel_logo_animation_202608080934.mp4" type="video/mp4"/>
 </video>
 </div>
-<div class="absolute inset-0 z-0 overflow-hidden">
-<div id="home-hero-slider" class="absolute inset-0 w-full h-full [&_.silkwood-slider]:h-full [&_.silkwood-slider]:min-h-full"></div>
+<div class="absolute inset-0 z-0 overflow-hidden bg-ink">
+<div id="home-hero-video" class="absolute inset-0 w-full h-full" data-yt-hero-mount data-yt-id="trBRtzuYnDg"></div>
 <div class="absolute inset-0 bg-black/40 pointer-events-none"></div>
 </div>
 <div class="home-hero-inner relative z-10 text-center px-4 md:px-6 max-w-4xl mx-auto flex flex-col items-center">
@@ -89,7 +89,7 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
             A Stay Worth Remembering
         </h1>
 <p class="hero-enter__text font-body-lg text-white/90 text-base md:text-xl mb-8 md:mb-10 max-w-2xl mx-auto">
-            106 rooms in Ikeja GRA, about 15 minutes from the airport, with pool, dining, gym, and Strands Spa.
+            91 rooms in Ikeja GRA, about 10 to 15 minutes from the airport, with pool, dining, gym, and Strands Spa.
         </p>
 <div class="hero-enter__cta flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
 <a href="/rooms" class="home-hero-cta btn-interact bg-warm-copper text-white px-8 py-3 md:px-10 md:py-4 font-label-caps uppercase tracking-widest">
@@ -111,10 +111,10 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 <span class="font-label-caps text-golden-ochre mb-4 block tracking-widest">WELCOME</span>
 <h2 class="font-headline-lg text-4xl md:text-5xl text-on-surface mb-8">Your Home Away From Home</h2>
 <p class="font-body-md text-on-surface-variant mb-6 leading-relaxed">
-            Silkwood Hotel is a four-star stay in Ikeja GRA for business and leisure travellers. About 15 minutes from the airport, and close to Ikeja City Mall and Ikeja Secretariat.
+            Silkwood Hotel is a four-star stay in Ikeja GRA for business and leisure travellers. About 10 to 15 minutes from the airport, and close to Ikeja City Mall and Ikeja Secretariat.
         </p>
 <p class="font-body-md text-on-surface-variant leading-relaxed">
-            There are 106 rooms across five types, plus a restaurant, bar, coffee shop, pool, Strands Bar, gym, and Strands Spa. Check-in is from 14:00; check-out is by 11:00.
+            There are 91 rooms across five types, plus a restaurant, bar, coffee shop, pool, Strands Bar, gym, and Strands Spa. Check-in is from 14:00; check-out is by 12:00.
         </p>
 </div>
 <div class="aspect-[4/3] overflow-hidden rounded-sm image-reveal">
@@ -127,7 +127,7 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 <div class="text-center mb-16 reveal-up">
 <span class="font-label-caps text-golden-ochre mb-4 block tracking-widest">ACCOMMODATIONS</span>
 <h2 class="font-headline-lg text-4xl md:text-5xl text-on-surface">Rooms &amp; Suites</h2>
-<p class="font-body-md text-on-surface-variant mt-4">106 rooms. Five types.</p>
+<p class="font-body-md text-on-surface-variant mt-4">91 rooms. Five types.</p>
 </div>
 <div class="stagger grid grid-cols-1 md:grid-cols-3 gap-8">
 <div class="reveal-up hover-lift bg-white group cursor-pointer shadow-sm">
@@ -248,7 +248,7 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 <span class="font-label-caps text-golden-ochre mb-4 block tracking-widest">THE DESTINATION</span>
 <h2 class="font-headline-lg text-4xl md:text-5xl text-on-surface mb-6">Discover Ikeja GRA</h2>
 <p class="font-body-md text-on-surface-variant mb-12 max-w-2xl mx-auto leading-relaxed">
-        About 15 minutes from Murtala Muhammed International Airport, and close to Ikeja City Mall, Ikeja Secretariat, Kalakuta Museum, Ndubuisi Kanu Park, and the New Afrika Shrine.
+        About 10 to 15 minutes from Murtala Muhammed International Airport, and close to Ikeja City Mall, Ikeja Secretariat, Kalakuta Museum, Ndubuisi Kanu Park, and the New Afrika Shrine.
     </p>
 </div>
 <div class="aspect-[21/9] w-full overflow-hidden image-reveal">
@@ -285,8 +285,8 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
 </section>
 </main>
 <div id="site-footer-root"></div>
-<script src="/js/hotel-images.js?v=53456c0e4d"></script>
-<script src="/js/site-chrome.js?v=f0f48b751d"></script>
+<script src="/js/hotel-images.js?v=67e3e39ca4"></script>
+<script src="/js/site-chrome.js?v=a2de14ed9a"></script>
 <script>
 (function () {
   var images = window.SilkwoodImages;
@@ -301,11 +301,6 @@ body.silkwood-loading>*:not(#silkwood-loader){visibility:hidden!important}
       window.SilkwoodChrome.initSliders(el);
     }
   }
-
-  mountSlider(document.getElementById("home-hero-slider"), images.home.heroFallback, {
-    modifier: "silkwood-slider--hero silkwood-slider--fill",
-    label: "Silkwood Hotel"
-  });
 
   mountSlider(document.getElementById("home-facilities-slider"), images.home.facilitiesSlider, {
     label: "Pool, gym and restaurant"
