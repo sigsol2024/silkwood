@@ -23,7 +23,7 @@
     classic: {
       id: "classic",
       name: "Classic Room",
-      countLabel: "42 rooms",
+      countLabel: "",
       href: "/room-details?room=classic",
       bookUrl: "https://app.stayeazi.com/reservation/silkwood-hotels/classic-room",
       cover: path("rooms/classic", "silkwood-4.jpg"),
@@ -44,7 +44,7 @@
       intro:
         "A calm, individually decorated room with air-conditioning, Wi-Fi, a work desk, mini bar, safe, and satellite TV.",
       about: [
-        "There are 42 Classic Rooms in the house — a considered base for business or leisure in Ikeja GRA.",
+        "A considered base for business or leisure in Ikeja GRA — calm, individually decorated, and ready for rest or work.",
         "Each room has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
         "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],
@@ -57,7 +57,7 @@
     deluxe: {
       id: "deluxe",
       name: "Deluxe Room",
-      countLabel: "30 rooms",
+      countLabel: "",
       href: "/room-details?room=deluxe",
       bookUrl: "https://app.stayeazi.com/reservation/silkwood-hotels/deluxe-room",
       cover: path("rooms/deluxe", "silkwood-11.jpg"),
@@ -78,7 +78,7 @@
       intro:
         "A larger stay with the same considered finish: tea and coffee, hairdryer, mini bar, and a desk for work or rest.",
       about: [
-        "There are 30 Deluxe Rooms — more space for guests who want room to settle in during a Lagos stay.",
+        "More space for guests who want room to settle in during a Lagos stay.",
         "Each room has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
         "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],
@@ -91,7 +91,7 @@
     premium: {
       id: "premium",
       name: "Premium Room",
-      countLabel: "24 rooms",
+      countLabel: "",
       href: "/room-details?room=premium",
       bookUrl: "https://app.stayeazi.com/reservation/silkwood-hotels/premium-room",
       cover: path("rooms/premium", "silkwood-22.jpg"),
@@ -112,7 +112,7 @@
       intro:
         "A step up in space and quiet, still with air-conditioning, satellite TV, a safe, and 24-hour room service.",
       about: [
-        "There are 24 Premium Rooms — quieter stays with more room to work and rest.",
+        "Quieter stays with more room to work and rest in Ikeja GRA.",
         "Each room has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
         "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],
@@ -125,7 +125,7 @@
     executive: {
       id: "executive",
       name: "Executive Room",
-      countLabel: "6 rooms",
+      countLabel: "",
       href: "/room-details?room=executive",
       bookUrl: "https://app.stayeazi.com/reservation/silkwood-hotels/executive-room",
       cover: path("rooms/executive", "silkwood-171.jpg"),
@@ -146,7 +146,7 @@
       intro:
         "A quieter, more spacious room for longer stays or work in Ikeja GRA, with a desk, mini bar, air-conditioning, and Wi-Fi.",
       about: [
-        "There are six Executive Rooms in the house — a quieter, more spacious stay for guests travelling for work or a longer visit to Ikeja GRA.",
+        "A quieter, more spacious stay for guests travelling for work or a longer visit to Ikeja GRA.",
         "Each room has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
         "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],
@@ -159,7 +159,7 @@
     diplomatic: {
       id: "diplomatic",
       name: "Diplomatic Suite",
-      countLabel: "4 suites",
+      countLabel: "",
       href: "/room-details?room=diplomatic",
       bookUrl: "https://app.stayeazi.com/reservation/silkwood-hotels/diplomatic-suite",
       cover: path("rooms/diplomatic-suite", "silkwood-201.jpg"),
@@ -180,7 +180,7 @@
       intro:
         "The most private stay in the house, with a mini bar, safe, satellite TV, and 24-hour room service.",
       about: [
-        "There are four Diplomatic Suites — the most private stays in the house for guests who need space and quiet.",
+        "The most private stays in the house for guests who need space and quiet.",
         "Each suite has air-conditioning, a hairdryer, tea and coffee, a work desk, mini bar, in-room safe, satellite TV, and Wi-Fi.",
         "24-hour room service is available. Check-in is from 14:00; check-out is by 12:00. Enquire for rates and availability."
       ],

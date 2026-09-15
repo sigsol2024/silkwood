@@ -131,7 +131,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </div>
 <div class="page-hero-inner relative z-10 px-margin-mobile lg:px-margin-desktop max-w-container-max mx-auto w-full">
 <div class="max-w-4xl">
-<p id="room-hero-count" class="hero-enter__text font-label-caps text-label-caps text-tertiary-fixed-dim uppercase tracking-widest mb-6">6 rooms</p>
+<p id="room-hero-count" class="hero-enter__text font-label-caps text-label-caps text-tertiary-fixed-dim uppercase tracking-widest mb-6" hidden></p>
 <h1 id="room-hero-title" class="hero-enter__title font-display-lg text-headline-lg-mobile md:text-display-lg text-on-primary mb-6 leading-tight drop-shadow-lg">Executive Room</h1>
 <p id="room-hero-intro" class="hero-enter__text font-body-lg text-body-lg text-on-primary/90 max-w-2xl font-light drop-shadow-md mb-8">A quieter, more spacious room for work or a longer stay in Ikeja GRA.</p>
 <!-- Compact Quick Facts -->
@@ -377,7 +377,7 @@ Space to work and rest.
     </a>
 </div>
 <div id="site-footer-root"></div>
-<script src="/js/hotel-images.js?v=f2b59de7a2"></script>
+<script src="/js/hotel-images.js?v=b94c1cca0c"></script>
 <script src="/js/site-chrome.js?v=de0eb6c4e5"></script>
 <script>
 (function () {
@@ -402,7 +402,16 @@ Space to work and rest.
   var ctaImg = document.getElementById("room-cta-img");
   if (ctaImg) { ctaImg.src = room.cover; ctaImg.alt = room.name + " at Silkwood Hotel"; }
   function setText(id, text) { var el = document.getElementById(id); if (el) el.textContent = text; }
-  setText("room-hero-count", room.countLabel);
+  var heroCount = document.getElementById("room-hero-count");
+  if (heroCount) {
+    if (room.countLabel) {
+      heroCount.textContent = room.countLabel;
+      heroCount.hidden = false;
+    } else {
+      heroCount.textContent = "";
+      heroCount.hidden = true;
+    }
+  }
   setText("room-hero-title", room.name);
   setText("room-hero-intro", room.intro);
   setText("room-about-lead", room.intro);
@@ -429,7 +438,7 @@ Space to work and rest.
       var r = img.getRoom(id);
       return '<div class="min-w-[85vw] md:min-w-0 snap-start group cursor-pointer fade-in-up text-center md:text-left"' + (i ? ' style="transition-delay:' + (i*100) + 'ms"' : '') + '>' +
         '<div class="aspect-[4/3] overflow-hidden mb-6 bg-surface-container-high relative"><img alt="' + r.name + '" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="' + r.cover + '" loading="lazy"/></div>' +
-        '<p class="font-label-caps text-[10px] text-tertiary-container uppercase tracking-widest mb-2">' + r.countLabel + '</p>' +
+        (r.countLabel ? '<p class="font-label-caps text-[10px] text-tertiary-container uppercase tracking-widest mb-2">' + r.countLabel + '</p>' : '') +
         '<h3 class="font-headline-sm text-xl text-ink mb-4">' + r.name + '</h3>' +
         '<a class="font-label-caps text-xs text-primary uppercase tracking-widest border-b border-primary pb-1 inline-block" href="' + r.href + '">View Room</a></div>';
     }).join("");
