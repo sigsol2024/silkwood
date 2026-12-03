@@ -31,7 +31,35 @@ DirectoryIndex index.html
 # Never show "Index of /" folder listings
 Options -Indexes
 
+# This is a static site — block common malware / server-script uploads from running
+<FilesMatch "(?i)\.(php|phtml|php3|php4|php5|php7|phps|phar|cgi|pl|asp|aspx|jsp|exe|sh)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# Hide backup / credential dumps if they ever get uploaded
+<FilesMatch "(?i)(^\.env|\.sql$|\.bak$|wpass\.txt|pass(word)?s?\.txt)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
 <IfModule mod_headers.c>
+  # Basic browser hardening
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
+
   # HTML — never serve a stale page (CSS/JS stay fresh via ?v= stamps)
   <FilesMatch "\.(html?)$">
     Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
