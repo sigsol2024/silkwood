@@ -28,11 +28,15 @@
 </IfModule>
 
 DirectoryIndex index.html
+# Never show "Index of /" folder listings
+Options -Indexes
 
 <IfModule mod_headers.c>
-  # HTML — must revalidate so stamped CSS/JS URLs stay fresh
+  # HTML — never serve a stale page (CSS/JS stay fresh via ?v= stamps)
   <FilesMatch "\.(html?)$">
-    Header set Cache-Control "no-cache"
+    Header set Cache-Control "no-store, no-cache, must-revalidate, max-age=0"
+    Header set Pragma "no-cache"
+    Header set Expires "0"
   </FilesMatch>
 
   # Fingerprinted CSS/JS — long cache

@@ -54,3 +54,13 @@ Dev-only folders stay off the live site: `tools/`, `tmp/`, `.github/`, `*.md`, `
 1. Visit https://silkwoodhotels.com/ — you should see the hotel site, not “Index of /”
 2. Ask your host to malware-scan the account
 3. Keep nginx/Apache clean-URL rules in place (see `CLEAN-URLS.md`)
+4. On **nginx**, also apply `autoindex off;` from `nginx-clean-urls.conf` so folder listings never appear
+
+## If you still see an old “Index of /” page
+The live site may already be fixed while your PC is stuck on old DNS/cache:
+
+1. Confirm `index.html` exists in File Manager (web root)
+2. Open: `https://silkwoodhotels.com/?v=fresh`
+3. In PowerShell: `ipconfig /flushdns`
+4. Try phone mobile data (not Wi‑Fi)
+5. Ask host to purge any CDN / server cache
