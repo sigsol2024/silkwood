@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Refreshing Silkwood Hotel…</title>
+<meta http-equiv="Cache-Control" content="no-store, no-cache, must-revalidate, max-age=0"/>
+<meta http-equiv="Pragma" content="no-cache"/>
+<meta http-equiv="Expires" content="0"/>
+<!-- Force browsers that hit this URL to drop old cached pages for this site -->
+<meta http-equiv="Clear-Site-Data" content="cache"/>
+<style>
+  body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;
+    font-family:Montserrat,system-ui,sans-serif;background:#fff1db;color:#1a0c04;text-align:center;padding:2rem}
+  p{max-width:28rem;line-height:1.5;opacity:.85}
+</style>
+<script>
+  // This URL was never the old "Index of /" page, so it loads fresh.
+  // Then send people to the real homepage with a new cache key.
+  (function () {
+    try {
+      if ("caches" in window) {
+        caches.keys().then(function (keys) {
+          keys.forEach(function (k) { caches.delete(k); });
+        });
+      }
+    } catch (e) {}
+    var next = "/?fresh=" + Date.now();
+    window.setTimeout(function () {
+      window.location.replace(next);
+    }, 400);
+  })();
+</script>
+</head>
+<body>
+  <div>
+    <p>Loading the latest Silkwood Hotel website…</p>
+    <p><a href="/?fresh=1">Continue</a></p>
+  </div>
+</body>
+</html>
