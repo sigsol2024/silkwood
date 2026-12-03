@@ -1,0 +1,60 @@
+# Deploy Silkwood to hosting on every push to main.
+# Wipes the remote web folder first, then uploads only the clean site files.
+# Required GitHub Secrets (Settings → Secrets and variables → Actions):
+#   FTP_SERVER      e.g. ftp.silkwoodhotels.com or the host IP
+#   FTP_USERNAME
+#   FTP_PASSWORD    (change this first if the site was hacked)
+#   FTP_SERVER_DIR  e.g. public_html/  or  ./  (must end with /)
+# Optional:
+#   FTP_PROTOCOL    ftp | ftps | ftps-legacy  (default: ftp)
+
+name: Deploy website
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Clean + deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Deploy (wipe remote junk, upload clean site)
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          # Use ftps / ftps-legacy here if your host requires it
+          protocol: ftp
+          server-dir: ${{ secrets.FTP_SERVER_DIR }}
+          # Deletes EVERYTHING in FTP_SERVER_DIR, then uploads the repo site.
+          # This removes malware (.php shells, 1337_DATA, etc.) that is not in Git.
+          dangerous-clean-slate: true
+          exclude: |
+            **/.git*
+            **/.git*/**
+            **/.github/**
+            **/.github/**/*
+            **/node_modules/**
+            **/.gitignore
+            **/.ftpignore
+            **/tools/**
+            **/tmp/**
+            **/reference_designs/**
+            **/images/image_backup/**
+            **/images/_extract_tmp/**
+            **/*.md
+            **/nginx-clean-urls.conf
+            **/rebuild_silkwood*
+            **/.DS_Store
+            **/Thumbs.db
+            **/.ftp-deploy-sync-state.json
